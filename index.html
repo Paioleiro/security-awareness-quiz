@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Security Awareness Quiz</title>
+  <meta name="description" content="A multilingual quiz that trains people to spot phishing, weak passwords, and social engineering.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <header>
+      <h1>🛡️ Security Awareness Quiz</h1>
+      <p class="tagline" id="tagline">Can you spot the scam? Ten questions, instant feedback.</p>
+    </header>
+
+    <!-- Start screen -->
+    <section id="start-screen">
+      <p id="choose-language">Choose your language / Escolha seu idioma:</p>
+      <div class="language-buttons">
+        <button class="language-btn" data-lang="en">🇬🇧 English</button>
+        <button class="language-btn" data-lang="pt">🇧🇷 Português</button>
+      </div>
+    </section>
+
+    <!-- Quiz screen -->
+    <section id="quiz-screen" hidden>
+      <div class="progress-wrap" aria-hidden="true">
+        <div class="progress-bar" id="progress-bar"></div>
+      </div>
+      <p class="progress-text" id="progress-text"></p>
+      <h2 id="question-text"></h2>
+      <div id="options"></div>
+      <div id="feedback" hidden>
+        <p id="feedback-title"></p>
+        <p id="feedback-text"></p>
+        <button id="next-btn"></button>
+      </div>
+    </section>
+
+    <!-- Result screen -->
+    <section id="result-screen" hidden>
+      <h2 id="result-title"></h2>
+      <p class="score" id="score-text"></p>
+      <p id="result-message"></p>
+      <button id="restart-btn"></button>
+    </section>
+
+    <footer>
+      <p>Personal learning project by
+        <a href="https://github.com/Paioleiro">Julio Reischoffer</a>.
+        Not affiliated with or endorsed by the United Nations.</p>
+    </footer>
+  </main>
+
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
