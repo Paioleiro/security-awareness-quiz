@@ -2,7 +2,7 @@
 
 A multilingual quiz that trains people to spot **phishing, weak passwords, and social engineering** — ten questions, instant feedback, and a short explanation after every answer.
 
-**Languages:** English 🇬🇧 · Português 🇧🇷 (French and Spanish planned)
+**Languages:** English 🇬🇧 · Português 🇧🇷 · Français 🇫🇷 · Español 🇪🇸
 
 ## Why I built this
 
@@ -15,7 +15,7 @@ All content is generic, publicly known security guidance. This is a personal lea
 - 10 questions covering phishing emails, suspicious links, passwords, multi-factor authentication, unknown USB devices, verification-code scams, public Wi-Fi, impersonation scams, and software updates
 - Instant feedback with an explanation of *why* each answer is right or wrong
 - Progress bar and final score with a result message
-- Language switcher (English / Português), structured so new languages are easy to add
+- Language switcher (English / Português / Français / Español), structured so new languages are easy to add
 - Mobile-friendly, no frameworks, no build step
 
 ## Run it locally
@@ -39,7 +39,7 @@ open index.html   # or just double-click the file
 
 ## Roadmap
 
-- [ ] Add French and Spanish question banks
+- [x] Add French and Spanish question banks
 - [ ] Question categories (phishing, passwords, physical security)
 - [ ] Trainer mode with discussion notes for each question
 - [ ] Screenshot and live demo link

@@ -33,6 +33,38 @@ const UI_TEXT = {
       "Excelente. Você identifica os truques e conhece os hábitos seguros. Compartilhe o que sabe com família e colegas."
     ],
     restart: "↺ Jogar novamente"
+  },
+  fr: {
+    tagline: "Saurez-vous repérer l'arnaque ? Dix questions, retour immédiat.",
+    questionOf: (current, total) => `Question ${current} sur ${total}`,
+    correct: "✅ Correct !",
+    wrong: "❌ Pas tout à fait.",
+    next: "Question suivante →",
+    seeResult: "Voir mon résultat →",
+    resultTitle: "Votre résultat",
+    score: (score, total) => `${score} / ${total}`,
+    messages: [
+      "Continuez à vous entraîner — les escrocs comptent sur la précipitation. Prenez votre temps, vérifiez l'expéditeur et confirmez par les canaux officiels.",
+      "Bons réflexes. Encore quelques habitudes — mots de passe uniques, MFA partout, mises à jour rapides — et vous serez difficile à tromper.",
+      "Excellent. Vous repérez les pièges et connaissez les bons réflexes. Partagez ce que vous savez avec votre famille et vos collègues."
+    ],
+    restart: "↺ Rejouer"
+  },
+  es: {
+    tagline: "¿Puedes detectar la estafa? Diez preguntas, respuesta inmediata.",
+    questionOf: (current, total) => `Pregunta ${current} de ${total}`,
+    correct: "✅ ¡Correcto!",
+    wrong: "❌ No exactamente.",
+    next: "Siguiente pregunta →",
+    seeResult: "Ver mi resultado →",
+    resultTitle: "Tu resultado",
+    score: (score, total) => `${score} / ${total}`,
+    messages: [
+      "Sigue practicando: los estafadores cuentan con que la gente tiene prisa. Ve con calma, comprueba el remitente y confirma por canales oficiales.",
+      "Buenos instintos. Unos hábitos más — contraseñas únicas, MFA en todo, actualizaciones al día — y será difícil engañarte.",
+      "Excelente. Detectas los trucos y conoces los hábitos seguros. Comparte lo que sabes con tu familia y colegas."
+    ],
+    restart: "↺ Jugar de nuevo"
   }
 };
 
@@ -76,7 +108,8 @@ function startQuiz(lang) {
   language = lang;
   currentQuestion = 0;
   score = 0;
-  document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
+  const htmlLang = { en: "en", pt: "pt-BR", fr: "fr", es: "es" };
+  document.documentElement.lang = htmlLang[lang] || "en";
   tagline.textContent = UI_TEXT[language].tagline;
   startScreen.hidden = true;
   resultScreen.hidden = true;
